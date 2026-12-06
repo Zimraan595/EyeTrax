@@ -1,24 +1,3 @@
-from __future__ import annotations
-
-from sklearn.linear_model import ElasticNet
-
-from . import register_model
-from .base import BaseModel
-
-
-class ElasticNetModel(BaseModel):
-    def __init__(self, *, alpha: float = 1.0, l1_ratio: float = 0.5) -> None:
-        super().__init__()
-        self._init_native(alpha=alpha, l1_ratio=l1_ratio)
-
-    def _init_native(self, **kw):
-        self.model = ElasticNet(**kw)
-
-    def _native_train(self, X, y):
-        self.model.fit(X, y)
-
-    def _native_predict(self, X):
-        return self.model.predict(X)
-
-
-register_model("elastic_net", ElasticNetModel)
+version https://git-lfs.github.com/spec/v1
+oid sha256:566ba4a6284311e957109b9265f7dc45f1dec9719010f7d7d5ff418965162833
+size 620

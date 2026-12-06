@@ -1,13 +1,3 @@
-from __future__ import annotations
-
-from abc import ABC, abstractmethod
-from typing import Tuple
-
-
-class BaseSmoother(ABC):
-
-    def __init__(self) -> None:
-        self.debug: dict = {}
-
-    @abstractmethod
-    def step(self, x: int, y: int) -> Tuple[int, int]: ...
+version https://git-lfs.github.com/spec/v1
+oid sha256:8a0bc822636447516dfb7f2791c69d907572a812ab331860e0aae3c91aa9523f
+size 280
